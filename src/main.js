@@ -1,17 +1,20 @@
-import "@fontsource/fraunces/latin-500.css";
-import "@fontsource/fraunces/latin-500-italic.css";
-import "@fontsource/fraunces/latin-600.css";
-import "@fontsource/outfit/latin-400.css";
-import "@fontsource/outfit/latin-500.css";
-import "@fontsource/outfit/latin-600.css";
+import "@fontsource/plus-jakarta-sans/latin-500.css";
+import "@fontsource/plus-jakarta-sans/latin-600.css";
+import "@fontsource/plus-jakarta-sans/latin-700.css";
+import "@fontsource/inter/latin-400.css";
+import "@fontsource/inter/latin-500.css";
+import "@fontsource/inter/latin-600.css";
 import "./styles.css";
 import { translate } from "./i18n.js";
 
 const STORAGE_KEY = "b2u-lang";
 const SERVICE_KEYS = {
-  logistics: "form.serviceLogistics",
-  marketplaces: "form.serviceMarketplaces",
   formation: "form.serviceFormation",
+  fda: "form.serviceFda",
+  trade: "form.serviceTrade",
+  warehouse: "form.serviceWarehouse",
+  marketplaces: "form.serviceMarketplaces",
+  distribution: "form.serviceDistribution",
   general: "form.serviceGeneral",
 };
 
@@ -231,7 +234,7 @@ function bindNavigation() {
   });
 
   window.addEventListener("resize", () => {
-    if (window.innerWidth >= 1080 && header.classList.contains("is-open")) setMenu(false);
+    if (window.innerWidth >= 1280 && header.classList.contains("is-open")) setMenu(false);
   });
 
   const onScroll = () => {
