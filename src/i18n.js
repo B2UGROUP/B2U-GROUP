@@ -22,7 +22,7 @@ const messages = {
     "hero.titleLead": "Do Brasil ao mercado americano,",
     "hero.titleEm": "com operação de ponta a ponta.",
     "hero.lede":
-      "A B2U GROUP é o One Stop Shop para marcas e vendedores brasileiros nos Estados Unidos: abertura de empresa, registros, importação, armazém próprio de 20.000 sq ft em Orlando, marketplaces e distribuição.",
+      "A B2U GROUP é o One Stop Shop para a entrada de marcas, produtos e empresas brasileiras no mercado dos Estados Unidos: abertura de empresa, registros, importação, armazém próprio de 20.000 sq ft em Orlando, marketplaces e distribuição.",
     "hero.primary": "Falar no WhatsApp",
     "hero.secondary": "Fale Conosco",
     "hero.note": "Português e inglês · Orlando, Flórida",
@@ -165,7 +165,7 @@ const messages = {
     "form.errorService": "Selecione um serviço.",
     "form.errorMessage": "Escreva uma mensagem entre 12 e 600 caracteres.",
     "footer.mission":
-      "One Stop Shop para marcas e vendedores brasileiros: da abertura da empresa à distribuição nos Estados Unidos.",
+      "One Stop Shop para a entrada de marcas, produtos e empresas brasileiras no mercado dos Estados Unidos, da abertura da empresa à distribuição.",
     "footer.nav": "Navegação",
     "footer.contact": "Contato",
     "footer.brand": "Brazil 2 USA",
@@ -193,7 +193,7 @@ const messages = {
     "hero.titleLead": "From Brazil to the U.S. market,",
     "hero.titleEm": "with end-to-end operations.",
     "hero.lede":
-      "B2U GROUP is the One Stop Shop for Brazilian brands and sellers in the United States: company formation, registrations, import, a 20,000 sq ft warehouse in Orlando, marketplaces, and distribution.",
+      "B2U GROUP is the One Stop Shop for the entry of Brazilian brands, products, and companies into the United States market: company formation, registrations, import, a 20,000 sq ft warehouse in Orlando, marketplaces, and distribution.",
     "hero.primary": "Chat on WhatsApp",
     "hero.secondary": "Request a Consultation",
     "hero.note": "Portuguese and English · Orlando, Florida",
@@ -336,7 +336,7 @@ const messages = {
     "form.errorService": "Select a service.",
     "form.errorMessage": "Write a message between 12 and 600 characters.",
     "footer.mission":
-      "A One Stop Shop for Brazilian brands and sellers, from company formation through distribution in the United States.",
+      "A One Stop Shop for the entry of Brazilian brands, products, and companies into the United States market, from company formation through distribution.",
     "footer.nav": "Navigation",
     "footer.contact": "Contact",
     "footer.brand": "Brazil 2 USA",
