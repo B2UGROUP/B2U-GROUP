@@ -194,6 +194,9 @@ function apply(next) {
   document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
     el.setAttribute("placeholder", t(el.dataset.i18nPlaceholder));
   });
+  document.querySelectorAll("[data-i18n-alt]").forEach((el) => {
+    el.setAttribute("alt", t(el.dataset.i18nAlt));
+  });
   document.querySelectorAll("[data-i18n-wa]").forEach((el) => {
     el.href = whatsappHref(t(el.dataset.i18nWa));
   });
