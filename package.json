@@ -12,5 +12,8 @@
     "@fontsource/inter": "^5.2.8",
     "@fontsource/plus-jakarta-sans": "^5.2.8",
     "vite": "^6.4.1"
+  },
+  "devDependencies": {
+    "wrangler": "^4.177.0"
   }
 }
