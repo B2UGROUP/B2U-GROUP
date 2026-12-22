@@ -342,9 +342,10 @@ a { color: inherit; }
   background: radial-gradient(460px 200px at 50% 0%, rgba(226, 174, 69, 0.2), transparent 72%);
 }
 
-.hero-mark img {
-  height: 196px;
-  width: auto;
+.hero-mark .us-flag {
+  display: block;
+  width: min(268px, 86%);
+  height: auto;
 }
 
 .hero-mark .tagline {
@@ -1012,7 +1013,7 @@ a { color: inherit; }
   .wrap { width: min(1120px, calc(100% - 1.7rem)); }
   .section { padding: 3.6rem 0; }
   .hero h1 { max-width: 14ch; }
-  .hero-mark img { height: 150px; }
+  .hero-mark .us-flag { width: min(220px, 78%); }
   .footer-brand .logo img { height: 140px; }
 }
 

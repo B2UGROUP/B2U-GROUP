@@ -19,6 +19,7 @@ const messages = {
     "whatsapp.floatLabel": "Abrir WhatsApp da B2U GROUP",
     "hero.kicker": "Desde 2010 · Brazil 2 USA",
     "hero.tagline": "Uma empresa americana que fala a sua língua!",
+    "hero.flagAlt": "Bandeira dos Estados Unidos",
     "hero.titleLead": "Do Brasil ao mercado americano,",
     "hero.titleEm": "com operação de ponta a ponta.",
     "hero.lede":
@@ -196,6 +197,7 @@ const messages = {
     "whatsapp.floatLabel": "Open B2U GROUP on WhatsApp",
     "hero.kicker": "Since 2010 · Brazil 2 USA",
     "hero.tagline": "An American company that speaks your language!",
+    "hero.flagAlt": "Flag of the United States",
     "hero.titleLead": "From Brazil to the U.S. market,",
     "hero.titleEm": "with end-to-end operations.",
     "hero.lede":
