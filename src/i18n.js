@@ -176,6 +176,7 @@ const messages = {
     "footer.nav": "Navegação",
     "footer.contact": "Contato",
     "footer.brand": "Brazil 2 USA",
+    "footer.visits": "Visitas",
   },
   en: {
     "skip": "Skip to content",
@@ -354,6 +355,7 @@ const messages = {
     "footer.nav": "Navigation",
     "footer.contact": "Contact",
     "footer.brand": "Brazil 2 USA",
+    "footer.visits": "Visitors",
   },
 };
 

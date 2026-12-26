@@ -8,6 +8,7 @@ import "./styles.css";
 import { translate } from "./i18n.js";
 
 const STORAGE_KEY = "b2u-lang";
+const VISIT_SESSION_KEY = "b2u-visit-counted";
 const SERVICE_KEYS = {
   formation: "form.serviceFormation",
   fda: "form.serviceFda",
@@ -27,6 +28,7 @@ const formAlert = document.getElementById("form-alert");
 
 let lang = "pt";
 let draft = null;
+let visitCount = null;
 
 function t(key) {
   return translate(lang, key);
@@ -211,6 +213,7 @@ function apply(next) {
 
   syncMenuLabel();
   refreshReady();
+  renderVisits();
 
   try {
     localStorage.setItem(STORAGE_KEY, lang);
@@ -299,6 +302,65 @@ function bindForm() {
   });
 }
 
+function visitLocale() {
+  return lang === "en" ? "en-US" : "pt-BR";
+}
+
+function renderVisits() {
+  const wrap = document.getElementById("contador-visitas");
+  const value = document.getElementById("contador-visitas-valor");
+  if (!wrap || !value) return;
+  if (!Number.isInteger(visitCount) || visitCount < 0) {
+    wrap.hidden = true;
+    value.textContent = "";
+    return;
+  }
+  value.textContent = visitCount.toLocaleString(visitLocale());
+  wrap.hidden = false;
+}
+
+function hideVisits() {
+  visitCount = null;
+  renderVisits();
+}
+
+async function loadVisits() {
+  let counted = false;
+  try {
+    counted = sessionStorage.getItem(VISIT_SESSION_KEY) === "1";
+  } catch {
+    counted = true;
+  }
+
+  try {
+    const response = await fetch("/api/visits", {
+      method: counted ? "GET" : "POST",
+      cache: "no-store",
+      headers: { Accept: "application/json" },
+    });
+    if (!response.ok) {
+      hideVisits();
+      return;
+    }
+    const data = await response.json();
+    if (!Number.isInteger(data?.count) || data.count < 0) {
+      hideVisits();
+      return;
+    }
+    visitCount = data.count;
+    if (!counted) {
+      try {
+        sessionStorage.setItem(VISIT_SESSION_KEY, "1");
+      } catch {
+        /* ignore private-mode storage failures */
+      }
+    }
+    renderVisits();
+  } catch {
+    hideVisits();
+  }
+}
+
 function bindFloat() {
   const floatBtn = document.getElementById("whatsapp-flutuante");
   const blockers = () => document.querySelectorAll(".hero-actions, .docket");
@@ -328,6 +390,7 @@ bindNavigation();
 bindLanguage();
 bindForm();
 bindFloat();
+loadVisits();
 
 let initial = "pt";
 try {
