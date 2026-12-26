@@ -1,13 +1,29 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "b2u-group",
+  "main": "./worker/index.js",
   "compatibility_date": "2026-12-17",
   "assets": {
     "directory": "./dist",
-    "not_found_handling": "single-page-application"
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api", "/api/*"]
   },
+  "kv_namespaces": [
+    {
+      "binding": "VISITS",
+      "id": "75043a910d554343a14e3b60a68fd637"
+    }
+  ],
   "observability": {
     "enabled": true
   },
-  "previews": {}
+  "previews": {
+    "kv_namespaces": [
+      {
+        "binding": "VISITS",
+        "id": "75043a910d554343a14e3b60a68fd637"
+      }
+    ]
+  }
 }
